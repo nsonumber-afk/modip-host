@@ -1,7 +1,7 @@
 # Danh sách máy chủ
 
-Hokage
-langlahokage.com:serverlist.txt
+Hokage test
+127.0.0.1:serverlist.txt
 
 Hokage s2
 103.129.126.229:serverlist.txt
